@@ -1,5 +1,5 @@
 # SkyePerms Wiki
-
+# 1.20.6 Wiki Coming Soon(TM)
 ## Introduction
 Welcome to the SkyePerms wiki! SkyePerms is a Minecraft Tag-Based Datapack Permission Manager developed by NobleSkye. This wiki serves as a guide to understanding and using SkyePerms effectively.
 
